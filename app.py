@@ -156,7 +156,6 @@ def show_login() -> None:
 # -------------------------
 def show_app() -> None:
     st.title("💻 KlaasGPT")
-    st.caption("Privat. Direkt. Leicht frech. Bisschen Boss Aura.")
 
     with st.sidebar:
         st.subheader("KlaasGPT")
