@@ -122,6 +122,7 @@ def call_model(messages: list[dict]) -> str:
 def show_login() -> None:
     st.title("💻 KlaasGPT Login")
     st.caption("Privater Zugang für Klaas & Charlie")
+    st.image("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdms1Nzd5OWRkd2o3YXExZDR5cG5iNjluOXZ6bmxoZzh0YjNwcWU5cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TFPdmm3rdzeZ0kP3zG/giphy.gif")
 
     password_input = st.text_input("Passwort", type="password")
 
